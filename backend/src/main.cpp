@@ -2,6 +2,7 @@
 #include "../lib/httplib.h"
 #include "TaskList.h"
 #include <iostream>
+#include <cstdlib>
 #include <mutex>
 #include <sstream>
 
